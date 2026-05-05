@@ -1,0 +1,44 @@
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled binaries and libraries
+bin/
+lib/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Runtime logs
+logs/
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Cache and temporary files
+.cache/
+*.tmp
+*.swp
+*.swo
+.DS_Store
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Local learning notes
+LEARNING_PLAN.md
+AGENTS.md
+memory.md
+habit.md
+terminology.md
